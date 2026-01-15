@@ -1,0 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto',
+    'Helvetica Neue', sans-serif;
+  font-size: 14px;
+  color: #d8d8d8;
+  background: #252525;
+}
+
+#root {
+  min-height: 100vh;
+}
